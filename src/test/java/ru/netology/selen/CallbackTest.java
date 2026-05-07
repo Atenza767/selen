@@ -36,6 +36,7 @@ class CallbackTest {
         driver = null;
     }
     @Test
+
     public void shouldTestSomething() {
 // TODO реализовать логику автотеста
     }
